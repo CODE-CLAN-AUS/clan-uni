@@ -7,6 +7,17 @@ export default defineNuxtConfig({
     url: 'https://uni.codeclan.org',
     name: 'CLAN UNI'
   },
+  routeRules: {
+    '/software-engineering/methodologies': {
+      redirect: { to: '/software-engineering/ci-cd', statusCode: 301 },
+    },
+    '/web-development/front-end/web-components/what-are-web-components': {
+      redirect: {
+        to: '/web-development/front-end/web-components',
+        statusCode: 301,
+      },
+    },
+  },
   modules: [
     '@nuxt/content',
     '@ant-design-vue/nuxt',
